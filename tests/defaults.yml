@@ -20,3 +20,6 @@ parameters:
           updateStrategy:
             registryPoll:
               interval: 10m
+    olmConfig:
+      features:
+        disableCopiedCSVs: true
