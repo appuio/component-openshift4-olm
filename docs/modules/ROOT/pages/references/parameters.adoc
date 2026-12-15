@@ -22,3 +22,10 @@ Each catalog source can be configured with its own settings such as source type,
 This allows you to customize which operator catalogs are available in your cluster.
 
 
+== `olmConfig`
+
+[horizontal]
+type:: dict
+default:: {}
+
+Conigure OLM opeartor, see https://olm.operatorframework.io/docs/advanced-tasks/configuring-olm/[OLM Configuration Documentation].

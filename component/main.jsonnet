@@ -9,6 +9,15 @@ local inv = kap.inventory();
 // The hiera parameters for the component
 local params = inv.parameters.openshift4_olm;
 
+local olmConfig = {
+  apiVersion: 'operators.coreos.com/v1',
+  kind: 'OLMConfig',
+  metadata: {
+    name: 'cluster',
+  },
+  spec: params.olmConfig,
+};
+
 local patchDisableDefaultSources = [
   espejote.managedResource('disable-default-sources', 'openshift-marketplace') {
     metadata+: {
@@ -101,6 +110,7 @@ local catalogSources = com.generateResources(params.catalogSources, olm.catalogS
 
 // Define outputs below
 {
+  [if std.length(params.olmConfig) > 0 then '10_olm_config']: espejote.clusterScopedObject('openshift-operator-lifecycle-manager', olmConfig),
   [if std.length(catalogSources) > 0 then '10_catalog_sources']: catalogSources,
   [if params.disableAllDefaultSources then '10_disable_default_sources']: patchDisableDefaultSources,
 }

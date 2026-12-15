@@ -5,3 +5,4 @@ parameters:
 
     disableAllDefaultSources: false
     catalogSources: {}
+    olmConfig: {}
