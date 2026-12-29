@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/projectsyn/commodore-component-template.git",
-  "commit": "1e263966e46faac75eda85c963a3d7cd91874d34",
+  "commit": "26aa81e49b72eea100e4630469c01cada4e45524",
   "checkout": "main",
   "context": {
     "cookiecutter": {
@@ -25,8 +25,10 @@
       "github_name": "component-openshift4-olm",
       "github_url": "https://github.com/appuio/component-openshift4-olm",
       "_template": "https://github.com/projectsyn/commodore-component-template.git",
-      "_commit": "1e263966e46faac75eda85c963a3d7cd91874d34"
+      "_commit": "26aa81e49b72eea100e4630469c01cada4e45524",
+      "_checkout": "main"
     }
   },
-  "directory": null
+  "directory": null,
+  "accept_hooks": true
 }
